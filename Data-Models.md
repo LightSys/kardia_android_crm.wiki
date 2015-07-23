@@ -48,3 +48,5 @@ These are what I believe to be the main data models that will be needed. I belie
 Basically, we will always keep the details about the current user stored in LoggedInAccount. Then, when a specific profile is requested in the app, we will load UserProfile with the information for the profile that is being loaded in the ProfileDetails view.
 
 Each of these 2 (or 3) classes will need it's own data repository with relevant implementations. I have begun implementing the repository for LoggedInAccount, but it's currently untested. Read up on the Repository Design Pattern for more info on this. 
+
+See Issue #19 for relevant diagrams.
